@@ -78,3 +78,7 @@ Slutpriset räknas som `(spotpris + summan av påslag) × (1 + VAT_RATE)`.
 
 Priserna hämtas från [se.elpris.eu](https://se.elpris.eu). Data kommer ursprungligen från ENTSO-E
 och kan avvika något från officiella priser.
+
+## Licens
+
+[MIT](LICENSE)
